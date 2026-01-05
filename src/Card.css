@@ -1,0 +1,30 @@
+.card{
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.1);
+    background-color: #161616;
+    font-size: small;
+}
+
+.Sell{
+    background-color: rgb(202, 66, 66);
+}
+.Buy{
+    background-color: rgb(75, 156, 75);
+}
+.Input {
+  width: 80px;         /* Standardized width */
+  text-align: center;   /* Centers the number inside */
+  padding: 10px; 
+  font-size: 8px;      /* Makes the number easy to read */
+  font-weight: bold;
+  outline: none;    
+      
+}
+.panel{
+    display: flex;
+    justify-content: center ;
+    align-items: center;
+    gap:10px;
+}
